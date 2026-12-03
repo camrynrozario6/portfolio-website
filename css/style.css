@@ -811,3 +811,9 @@ main.case .flow-scale strong { font-weight: 500; }
 @media (max-width: 1000px) { main.case .flow-grid { grid-template-columns: 1fr; } }
 @media (max-width: 700px) {
 }
+
+/* SupplySync: tighter space under the section labels */
+body.theme-supplysync main.case section > .eyebrow,
+body.theme-supplysync main.case .sub > .eyebrow { margin-bottom: -14px; }
+body.theme-supplysync main.case #interview[style*="none"] + #pain-points { margin-top: 0; }
+body.theme-supplysync main.case #interview[style*="none"] + #pain-points > h3.subheader { margin-top: 28px; }
