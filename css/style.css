@@ -817,3 +817,14 @@ body.theme-supplysync main.case section > .eyebrow,
 body.theme-supplysync main.case .sub > .eyebrow { margin-bottom: -14px; }
 body.theme-supplysync main.case #interview[style*="none"] + #pain-points { margin-top: 0; }
 body.theme-supplysync main.case #interview[style*="none"] + #pain-points > h3.subheader { margin-top: 0; }
+
+/* SupplySync: more comfortable line spacing */
+body.theme-supplysync main.case p:not(.eyebrow):not(.evidence-label):not(.source):not(.callout-q) { line-height: 1.7; }
+body.theme-supplysync main.case .xl-header { line-height: 1.22; }
+body.theme-supplysync main.case h2.subheader,
+body.theme-supplysync main.case h3.subheader,
+body.theme-supplysync main.case .callout-q { line-height: 1.35; }
+body.theme-supplysync main.case ul.evidence li,
+body.theme-supplysync main.case table { line-height: 1.7; }
+body.theme-supplysync main.case section > .eyebrow,
+body.theme-supplysync main.case .sub > .eyebrow { margin-bottom: -8px; }
