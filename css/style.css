@@ -816,4 +816,4 @@ main.case .flow-scale strong { font-weight: 500; }
 body.theme-supplysync main.case section > .eyebrow,
 body.theme-supplysync main.case .sub > .eyebrow { margin-bottom: -14px; }
 body.theme-supplysync main.case #interview[style*="none"] + #pain-points { margin-top: 0; }
-body.theme-supplysync main.case #interview[style*="none"] + #pain-points > h3.subheader { margin-top: 28px; }
+body.theme-supplysync main.case #interview[style*="none"] + #pain-points > h3.subheader { margin-top: 0; }
