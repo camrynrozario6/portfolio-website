@@ -16,7 +16,7 @@
       { text: "Nook", href: "nook.html" },
       { text: "CIBC", href: "" },
       { text: "SupplySync", href: "supplysync.html" },
-      { text: "PRESTO", href: "" }
+      // hidden for now: { text: "PRESTO", href: "" }
     ]},
     { label: "Playground", links: [
       { text: "Paintings", href: "paintings.html" },
