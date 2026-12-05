@@ -902,3 +902,8 @@ body.theme-supplysync main.case #secondary-research .reddit-card blockquote p { 
 body.theme-supplysync main.case #secondary-research .reddit-card .reddit-tags { padding: 0; }
 body.theme-supplysync main.case #secondary-research .reddit-foot { margin: 0; padding: 0; gap: 12px; align-self: stretch; }
 body.theme-supplysync main.case #secondary-research .reddit-link { min-height: 0; line-height: 1.6; }
+/* SupplySync: close up the large gaps between intro text and content */
+body.theme-supplysync main.case .research-block { margin-top: 8px; gap: 8px; }
+body.theme-supplysync main.case #pain-points .pain-list { margin-top: 0; }
+body.theme-supplysync main.case #pain-points .pain-row summary { padding: 14px 0; }
+body.theme-supplysync main.case #pain-points .pain-body { padding-bottom: 14px; }
