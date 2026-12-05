@@ -886,3 +886,10 @@ body.theme-supplysync main.case .reddit-card .reddit-votes { margin-top: auto; p
 body.theme-supplysync main.case .reddit-card .reddit-votes { gap: 8px; }
 body.theme-supplysync main.case .reddit-card .vote-pill, body.theme-supplysync main.case .reddit-card .comment-pill { gap: 6px; padding: 5px 10px; font-size: 0.8125rem; }
 body.theme-supplysync main.case .reddit-card .reddit-votes svg { width: 15px; height: 15px; }
+/* post link sits under the vote buttons */
+main.case .reddit-foot { margin-top: auto; padding-top: 12px; display: flex; flex-direction: column; gap: 8px; align-self: stretch; }
+body.theme-supplysync main.case .reddit-card .reddit-foot .reddit-votes { margin: 0; padding: 0; align-self: flex-start; }
+body.theme-supplysync main.case .reddit-card .reddit-link { font-size: 0.875rem; min-height: 1.5em; }
+main.case .reddit-link a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@supports (grid-template-rows: subgrid) { @media (min-width: 1001px) { main.case .reddit-foot { justify-content: flex-start; } } }
+@media (min-width: 1001px) { main.case .reddit-foot { margin-top: 0; align-self: start; } }
