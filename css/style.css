@@ -189,7 +189,7 @@ main {
 .marquee { overflow: hidden; margin-top: var(--s7); }
 .marquee-track { display: flex; gap: var(--s3); width: max-content; animation: marquee 60s linear infinite; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
-.marquee img { height: 300px; width: auto; border-radius: var(--radius); }
+.marquee img { height: 300px; width: auto; border-radius: 0; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } .marquee { overflow-x: auto; } }
 
