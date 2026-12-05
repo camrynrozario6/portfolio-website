@@ -828,3 +828,9 @@ body.theme-supplysync main.case ul.evidence li,
 body.theme-supplysync main.case table { line-height: 1.7; }
 body.theme-supplysync main.case section > .eyebrow,
 body.theme-supplysync main.case .sub > .eyebrow { margin-bottom: -8px; }
+
+/* SupplySync: purchaser pain points as cards */
+main.case .pain-grid { margin-top: var(--s3); }
+main.case .pain-item .pain-icon { width: 42px; height: 42px; border-radius: 10px; background: #dceafb; }
+main.case .pain-item .impact { font-size: 0.9375rem; line-height: 1.6; color: var(--secondary-brown); }
+main.case .pain-item .kw { font-weight: 500; color: #141416; }
