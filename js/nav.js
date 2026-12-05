@@ -43,7 +43,7 @@
     { label: "SupplySync Index", links: [
       { text: "Overview", href: "#overview" },
       { text: "The Starting Point", href: "#starting-point" },
-      { text: "Primary Research Question", href: "#research-question" },
+      // hidden for now: { text: "Primary Research Question", href: "#research-question" },
       { text: "Secondary Research", href: "#secondary-research" },
       { text: "Interview with an Industry Professional", href: "#industry-interview" },
       { text: "Competitor Analysis", href: "#research" },
