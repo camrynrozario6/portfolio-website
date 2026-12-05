@@ -920,3 +920,12 @@ body.theme-supplysync main.case #synthesis .finding-card:nth-child(1) { backgrou
 /* About carousel: controlled by js/carousel.js */
 .marquee.is-swipe { overflow: hidden; touch-action: pan-y; cursor: ew-resize; user-select: none; }
 .marquee.is-swipe .marquee-track { animation: none; will-change: transform; }
+/* Home: titles, descriptions and tags level across the three projects, wider columns gap */
+@media (min-width: 861px) {
+  .projects#project-previews { column-gap: 48px; }
+  @supports (grid-template-rows: subgrid) {
+    .projects#project-previews > .project { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: var(--s2); align-content: start; }
+    .projects#project-previews > .project > p.meta { margin: 8px 0 0; align-self: start; }
+  }
+}
+@media (min-width: 861px) { .projects#project-previews { column-gap: 44px; } .projects#project-previews > .project > p.meta { font-size: 0.875rem; } }
