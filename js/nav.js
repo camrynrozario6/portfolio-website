@@ -46,7 +46,8 @@
       { text: "Primary Research Question", href: "#research-question" },
       { text: "Secondary Research", href: "#secondary-research" },
       { text: "Interview with an Industry Professional", href: "#industry-interview" },
-      { text: "Competitor Analysis", href: "#research" }
+      { text: "Competitor Analysis", href: "#research" },
+      { text: "Synthesis", href: "#synthesis" }
     ]}
   ];
 
