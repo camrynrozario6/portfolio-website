@@ -982,3 +982,15 @@ body.theme-supplysync main.case .split.reddit-split { row-gap: 12px; }
 body.theme-supplysync main.case .split.reddit-split .split-head { grid-column: 1 / -1; }
 body.theme-supplysync main.case .split.reddit-split .split-title span { display: inline; }
 body.theme-supplysync main.case .split.reddit-split .reddit-grid { margin-top: 20px; }
+
+/* SupplySync: breathing room between research methods */
+body.theme-supplysync main.case #secondary-research .split + .split { margin-top: 144px; }
+body.theme-supplysync main.case #industry-interview,
+body.theme-supplysync main.case #research,
+body.theme-supplysync main.case #synthesis { margin-top: 144px; }
+@media (max-width: 900px) {
+  body.theme-supplysync main.case #secondary-research .split + .split,
+  body.theme-supplysync main.case #industry-interview,
+  body.theme-supplysync main.case #research,
+  body.theme-supplysync main.case #synthesis { margin-top: 88px; }
+}
