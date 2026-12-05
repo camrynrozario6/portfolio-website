@@ -929,21 +929,18 @@ body.theme-supplysync main.case #synthesis .finding-card:nth-child(1) { backgrou
   }
 }
 @media (min-width: 861px) { .projects#project-previews { column-gap: 44px; } .projects#project-previews > .project > p.meta { font-size: 0.875rem; } }
-/* SupplySync: Ivalua industry research stats (plain list: number, bold headline, grey detail) */
-main.case .ivalua { display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px; }
-main.case .ivalua-stats { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
-main.case .ivalua-stats li { display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: baseline; max-width: 700px; }
-main.case .ivalua-stats .stat-num { font-size: 1.25rem; font-weight: 600; line-height: 1.5; color: #111318; }
-main.case .ivalua-stats h4 { font-size: 1.25rem; font-weight: 600; line-height: 1.5; color: #111318; }
-body.theme-supplysync main.case .ivalua-stats p { margin-top: 4px; font-size: 1.0625rem; line-height: 1.7; color: #7a7d84; }
-@media (max-width: 700px) { main.case .ivalua-stats li { grid-template-columns: 56px 1fr; gap: 12px; } }
+body.theme-supplysync main.case #synthesis ul.synth-examples { list-style: disc; padding-left: 18px; }
+/* SupplySync: Ivalua research box */
+main.case .ivalua-title { font-family: inherit; font-size: 1.25rem; font-weight: 600; line-height: 1.4; color: #111318; }
+body.theme-supplysync main.case .ivalua-sample { font-size: 1.0625rem; }
+main.case .ivalua-sample strong { font-weight: 600; }
+main.case .ivalua { display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+main.case .ivalua-stats { list-style: none; margin: 0; padding: 0 24px; border: 1px solid #e0e3e8; border-radius: 20px; background: #fff; }
+main.case .ivalua-stats li { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: start; padding: 24px 0; }
+main.case .ivalua-stats li + li { border-top: 1px solid #e0e3e8; }
+main.case .ivalua-stats .stat-num { font-size: 1.75rem; font-weight: 600; line-height: 1.15; color: #007AFF; }
+body.theme-supplysync main.case .ivalua-stats p { font-size: 1.0625rem; line-height: 1.65; color: #222428; }
 body.theme-supplysync main.case .ivalua-source { font-size: 0.875rem; }
 main.case .ivalua-source a { color: #66676b; text-decoration: underline; text-underline-offset: 3px; }
-main.case cite { font-style: italic; }
-body.theme-supplysync main.case #synthesis ul.synth-examples { list-style: disc; padding-left: 18px; }
-/* Ivalua stats: full page width, blue numbers */
-main.case .ivalua-stats li { max-width: none; width: 100%; grid-template-columns: 120px 1fr; }
-main.case .ivalua-stats .stat-num { color: #007AFF; font-size: 2.25rem; line-height: 1.1; }
-@media (max-width: 700px) { main.case .ivalua-stats li { grid-template-columns: 72px 1fr; } main.case .ivalua-stats .stat-num { font-size: 1.5rem; } }
-body.theme-supplysync main.case .ivalua-stats li { align-items: start; } body.theme-supplysync main.case .ivalua-stats .stat-num { line-height: 0.95; padding-top: 1px; } body.theme-supplysync main.case .ivalua-stats h4 { margin: 0; line-height: 1.35; }
-body.theme-supplysync main.case .ivalua-stats .stat-num { font-size: 1.25rem; line-height: 1.35; padding-top: 0; } body.theme-supplysync main.case .ivalua-stats li { grid-template-columns: 64px 1fr; gap: 16px; }
+@media (max-width: 700px) { main.case .ivalua-stats { padding: 0 16px; } main.case .ivalua-stats li { grid-template-columns: 64px 1fr; gap: 12px; } main.case .ivalua-stats .stat-num { font-size: 1.375rem; } }
+body.theme-supplysync main.case #synthesis .finding-card { display: flex; flex-direction: column; grid-row: auto; gap: 12px; }
