@@ -944,3 +944,22 @@ body.theme-supplysync main.case .ivalua-source { font-size: 0.875rem; }
 main.case .ivalua-source a { color: #66676b; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 700px) { main.case .ivalua-stats { padding: 0 16px; } main.case .ivalua-stats li { grid-template-columns: 64px 1fr; gap: 12px; } main.case .ivalua-stats .stat-num { font-size: 1.375rem; } }
 body.theme-supplysync main.case #synthesis .finding-card { display: flex; flex-direction: column; grid-row: auto; gap: 12px; }
+
+/* SupplySync: two-column research layout */
+body.theme-supplysync main.case .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 56px; row-gap: 32px; align-items: start; }
+body.theme-supplysync main.case .split + .split { margin-top: 72px; }
+body.theme-supplysync main.case .split-head { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+body.theme-supplysync main.case .split-head > * { margin: 0; }
+body.theme-supplysync main.case .split-title { font-size: clamp(1.6rem, 1.2rem + 1vw, 2.1rem); font-weight: 600; line-height: 1.25; }
+body.theme-supplysync main.case .split-title span { display: block; color: #777b83; }
+body.theme-supplysync main.case .stat-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 36px; }
+body.theme-supplysync main.case .stat-rows li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: 16px; }
+body.theme-supplysync main.case .stat-rows .stat-num { font-size: 1.25rem; font-weight: 600; line-height: 1.4; color: #0857b5; }
+body.theme-supplysync main.case .stat-rows h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.4; margin: 0 0 6px; }
+body.theme-supplysync main.case .stat-rows p { margin: 0; color: #5c626c; }
+body.theme-supplysync main.case .split .reddit-grid { grid-template-columns: minmax(0, 1fr); margin: 0; }
+body.theme-supplysync main.case .split .reddit-grid > .reddit-card { grid-row: auto; display: flex; flex-direction: column; gap: 12px; }
+body.theme-supplysync main.case .split .pain-list { margin: 0; }
+@media (max-width: 900px) {
+  body.theme-supplysync main.case .split { grid-template-columns: minmax(0, 1fr); }
+}
