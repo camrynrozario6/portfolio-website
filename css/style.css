@@ -963,3 +963,19 @@ body.theme-supplysync main.case .split .pain-list { margin: 0; }
 @media (max-width: 900px) {
   body.theme-supplysync main.case .split { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* SupplySync: Reddit cards in a row */
+body.theme-supplysync main.case .split.reddit-split .reddit-grid { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+body.theme-supplysync main.case .split.reddit-split .reddit-grid > .reddit-card .reddit-foot { margin-top: auto; }
+@media (max-width: 900px) {
+  body.theme-supplysync main.case .split.reddit-split .reddit-grid { grid-template-columns: minmax(0, 1fr); }
+}
+body.theme-supplysync main.case .split.reddit-split .reddit-grid > .reddit-card { align-self: stretch; height: 100%; margin: 0; box-sizing: border-box; }
+body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.finding-card.reddit-card { display: flex !important; flex-direction: column; }
+body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.reddit-card > div.reddit-foot { margin-top: auto !important; }
+
+/* SupplySync: Fraunces headers */
+body.theme-supplysync main.case .xl-header,
+body.theme-supplysync main.case h2.subheader,
+body.theme-supplysync main.case h3.subheader,
+body.theme-supplysync main.case .split-title { font-family: "Fraunces", Georgia, "Times New Roman", serif; }
