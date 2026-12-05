@@ -856,11 +856,6 @@ main.case .pain-body { padding-left: 44px; }
 
 /* SupplySync: secondary research Reddit quotes */
 main.case .reddit-card { margin: 0; }
-main.case .reddit-votes { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: #007AFF; }
-body.theme-supplysync main.case .reddit-card .reddit-votes { color: #007AFF; line-height: 1.2; }
-main.case .reddit-votes svg { width: 24px; height: 24px; }
-main.case .reddit-votes span { font-size: 2.25rem; font-weight: 600; }
-main.case .reddit-votes small { font-size: 0.875rem; color: #66676b; }
 main.case .reddit-card blockquote { margin: 0; }
 main.case .reddit-card blockquote p { font-size: 1rem; }
 main.case .reddit-card mark { background: rgba(0, 122, 255, 0.12); color: #222326; font-weight: 500; border-radius: 3px; padding: 0 2px; }
@@ -869,9 +864,18 @@ body.theme-supplysync main.case .reddit-card .reddit-tags li { padding: 3px 10px
 main.case .reddit-card .source { margin-top: auto; padding-top: 8px; font-size: 0.875rem; color: #66676b; }
 main.case .reddit-card .source a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @supports (grid-template-rows: subgrid) { @media (min-width: 1001px) { body.theme-supplysync main.case .reddit-card { grid-row: span 5; } } }
-main.case .reddit-votes small { flex-basis: 100%; }
 /* Reddit-style post labels for the complaint tags */
 body.theme-supplysync main.case .reddit-card .reddit-tags { gap: 6px; }
 body.theme-supplysync main.case .reddit-card .reddit-tags li { padding: 2px 10px; border-radius: 999px; background: #ffb4ac; color: #141416; font-family: inherit; font-size: 0.8125rem; font-weight: 500; line-height: 1.6; }
 body.theme-supplysync main.case .reddit-card .reddit-tags li:nth-child(2) { background: #ffd9a8; }
 body.theme-supplysync main.case .reddit-card .reddit-tags li:nth-child(3) { background: #e4e8da; }
+/* Reddit-style vote and comment buttons */
+main.case .reddit-votes { display: flex; flex-wrap: wrap; gap: 10px; }
+body.theme-supplysync main.case .reddit-card .reddit-votes { line-height: 1.2; }
+main.case .vote-pill, main.case .comment-pill { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+main.case .vote-pill { background: #FF4500; color: #fff; }
+main.case .comment-pill { background: #e8eadb; color: #141416; }
+main.case .reddit-votes svg { width: 20px; height: 20px; fill: none; }
+main.case .reddit-votes svg.up { fill: currentColor; }
+main.case .reddit-votes svg.down { transform: rotate(180deg); }
+main.case .reddit-votes .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
