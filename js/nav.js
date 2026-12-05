@@ -44,8 +44,8 @@
       { text: "Overview", href: "#overview" },
       { text: "The Starting Point", href: "#starting-point" },
       { text: "Primary Research Question", href: "#research-question" },
-      { text: "Interview with an Industry Professional", href: "#industry-interview" },
-      { text: "Competitor Analysis", href: "#research" }
+      { text: "Competitor Analysis", href: "#research" },
+      { text: "Interview with an Industry Professional", href: "#industry-interview" }
     ]}
   ];
 
