@@ -917,3 +917,6 @@ body.theme-supplysync main.case #synthesis .finding-card:nth-child(1) { backgrou
 /* Home: three featured projects side by side in one row */
 @media (min-width: 861px) { .projects#project-previews { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
 @media (max-width: 860px) { .projects#project-previews { grid-template-columns: 1fr; } }
+/* About carousel: controlled by js/carousel.js */
+.marquee.is-swipe { overflow: hidden; touch-action: pan-y; cursor: ew-resize; user-select: none; }
+.marquee.is-swipe .marquee-track { animation: none; will-change: transform; }
