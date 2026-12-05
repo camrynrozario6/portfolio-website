@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261205m">
+  <link rel="stylesheet" href="css/style.css?v=20261205n">
   <script>/* page-load animation: hide content until it flows in (skipped if reduced motion) */
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       document.documentElement.classList.add("js-reveal");
@@ -299,43 +299,15 @@
         <h2 class="subheader">What the research points to</h2>
         <p>Three themes connecting my interview with a procurement professional and the Reddit posts.</p>
         <div class="research-block">
-          <div class="finding-grid">
-            <div class="finding-card synth-card">
-              <p class="evidence-label">Theme 01</p>
-              <h4>Information is scattered</h4>
-              <p>Purchasers have to piece together updates from several places.</p>
-              <div class="evidence-block">
-                <p class="evidence-label">Heard in</p>
-                <ul class="evidence">
-                  <li><span class="hl">Interview:</span> work spread across ERP systems, spreadsheets and emails.</li>
-                  <li><span class="hl">Reddit:</span> digging through email threads to find the latest version.</li>
-                </ul>
-              </div>
-            </div>
-            <div class="finding-card synth-card">
-              <p class="evidence-label">Theme 02</p>
-              <h4>Follow-ups rely on the purchaser</h4>
-              <p>Keeping track of what is outstanding takes manual effort and memory.</p>
-              <div class="evidence-block">
-                <p class="evidence-label">Heard in</p>
-                <ul class="evidence">
-                  <li><span class="hl">Interview:</span> supplier reminders get ignored, and follow-ups can be overlooked.</li>
-                  <li><span class="hl">Reddit:</span> keeping a daily log to avoid relying entirely on memory.</li>
-                </ul>
-              </div>
-            </div>
-            <div class="finding-card synth-card">
-              <p class="evidence-label">Theme 03</p>
-              <h4>Official systems lag behind the work</h4>
-              <p>The real work often happens outside the tools meant to manage it.</p>
-              <div class="evidence-block">
-                <p class="evidence-label">Heard in</p>
-                <ul class="evidence">
-                  <li><span class="hl">Interview:</span> updating supplier records involves lengthy approvals.</li>
-                  <li><span class="hl">Reddit:</span> the inbox acts as the workflow, with systems updated afterwards.</li>
-                </ul>
-              </div>
-            </div>
+          <div class="synth-wrap">
+            <table class="synth-table">
+              <thead><tr><th scope="col">Theme</th><th scope="col">Interview</th><th scope="col">Reddit</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span class="synth-theme">Information is scattered</span><span class="synth-desc">Purchasers have to piece together updates from several places.</span></th><td>Work spread across ERP systems, spreadsheets and emails.</td><td>Digging through email threads to find the latest version.</td></tr>
+                <tr><th scope="row"><span class="synth-theme">Follow-ups rely on the purchaser</span><span class="synth-desc">Keeping track of what is outstanding takes manual effort and memory.</span></th><td>Supplier reminders get ignored, and follow-ups can be overlooked.</td><td>Keeping a daily log to avoid relying entirely on memory.</td></tr>
+                <tr><th scope="row"><span class="synth-theme">Official systems lag behind the work</span><span class="synth-desc">The real work often happens outside the tools meant to manage it.</span></th><td>Updating supplier records involves lengthy approvals.</td><td>The inbox acts as the workflow, with systems updated afterwards.</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
