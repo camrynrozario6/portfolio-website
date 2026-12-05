@@ -913,3 +913,4 @@ body.theme-supplysync main.case #synthesis .finding-card > .evidence-label:first
 body.theme-supplysync main.case #synthesis .finding-card .evidence .hl { color: #0053ad; }
 body.theme-supplysync main.case #synthesis .finding-card:nth-child(2) { background: #f6933b; }
 body.theme-supplysync main.case #synthesis .finding-card:nth-child(2) :is(h4, p, li, .hl, .evidence-label) { color: #fff; }
+body.theme-supplysync main.case #synthesis .finding-card:nth-child(1) { background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15), #fff); box-shadow: 0 2px 14px rgba(20, 20, 22, 0.035); }
