@@ -879,3 +879,6 @@ main.case .reddit-votes svg { width: 20px; height: 20px; fill: none; }
 main.case .reddit-votes svg.up { fill: currentColor; }
 main.case .reddit-votes svg.down { transform: rotate(180deg); }
 main.case .reddit-votes .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Reddit post order: subreddit on top, vote buttons at the bottom */
+body.theme-supplysync main.case .reddit-card .source { margin: 0; padding: 0; }
+body.theme-supplysync main.case .reddit-card .reddit-votes { margin-top: auto; padding-top: 12px; align-self: end; }
