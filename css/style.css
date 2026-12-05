@@ -882,3 +882,7 @@ main.case .reddit-votes .sr { position: absolute; width: 1px; height: 1px; overf
 /* Reddit post order: subreddit on top, vote buttons at the bottom */
 body.theme-supplysync main.case .reddit-card .source { margin: 0; padding: 0; }
 body.theme-supplysync main.case .reddit-card .reddit-votes { margin-top: auto; padding-top: 12px; align-self: end; }
+/* smaller vote and comment buttons */
+body.theme-supplysync main.case .reddit-card .reddit-votes { gap: 8px; }
+body.theme-supplysync main.case .reddit-card .vote-pill, body.theme-supplysync main.case .reddit-card .comment-pill { gap: 6px; padding: 5px 10px; font-size: 0.8125rem; }
+body.theme-supplysync main.case .reddit-card .reddit-votes svg { width: 15px; height: 15px; }
