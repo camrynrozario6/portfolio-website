@@ -48,7 +48,11 @@
       { text: "Interview with an Industry Professional", href: "#industry-interview" },
       { text: "Competitor Analysis", href: "#research" },
       { text: "TL;DR", href: "#synthesis" },
-      { text: "Lo Fi Sketches", href: "#wireframes" }
+      { text: "Lo Fi Sketches", href: "#wireframes" },
+      { text: "Mid Fidelity Testing", href: "#midfi" },
+      { text: "Brand Identity and Design System", href: "#brand" },
+      { text: "Final Product", href: "#final" },
+      { text: "Reflections", href: "#reflections" }
     ]}
   ];
 
