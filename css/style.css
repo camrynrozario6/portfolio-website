@@ -870,3 +870,8 @@ main.case .reddit-card .source { margin-top: auto; padding-top: 8px; font-size: 
 main.case .reddit-card .source a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @supports (grid-template-rows: subgrid) { @media (min-width: 1001px) { body.theme-supplysync main.case .reddit-card { grid-row: span 5; } } }
 main.case .reddit-votes small { flex-basis: 100%; }
+/* Reddit-style post labels for the complaint tags */
+body.theme-supplysync main.case .reddit-card .reddit-tags { gap: 6px; }
+body.theme-supplysync main.case .reddit-card .reddit-tags li { padding: 2px 10px; border-radius: 999px; background: #ffb4ac; color: #141416; font-family: inherit; font-size: 0.8125rem; font-weight: 500; line-height: 1.6; }
+body.theme-supplysync main.case .reddit-card .reddit-tags li:nth-child(2) { background: #ffd9a8; }
+body.theme-supplysync main.case .reddit-card .reddit-tags li:nth-child(3) { background: #e4e8da; }
