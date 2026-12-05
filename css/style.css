@@ -853,3 +853,20 @@ main.case .pain-row summary { justify-content: flex-start; gap: 18px; }
 main.case .pain-row summary::after { margin-left: auto; }
 main.case .pain-row .pain-ico { flex: none; width: 26px; height: 26px; fill: currentColor; color: #007AFF; }
 main.case .pain-body { padding-left: 44px; }
+
+/* SupplySync: secondary research Reddit quotes */
+main.case .reddit-card { margin: 0; }
+main.case .reddit-votes { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: #007AFF; }
+body.theme-supplysync main.case .reddit-card .reddit-votes { color: #007AFF; line-height: 1.2; }
+main.case .reddit-votes svg { width: 24px; height: 24px; }
+main.case .reddit-votes span { font-size: 2.25rem; font-weight: 600; }
+main.case .reddit-votes small { font-size: 0.875rem; color: #66676b; }
+main.case .reddit-card blockquote { margin: 0; }
+main.case .reddit-card blockquote p { font-size: 1rem; }
+main.case .reddit-card mark { background: rgba(0, 122, 255, 0.12); color: #222326; font-weight: 500; border-radius: 3px; padding: 0 2px; }
+main.case .reddit-tags { list-style: none; margin: 0; padding: 8px 0 0; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; }
+body.theme-supplysync main.case .reddit-card .reddit-tags li { padding: 3px 10px; border-radius: 999px; background: rgba(0, 122, 255, 0.1); color: #0058B8; font-size: 0.8125rem; line-height: 1.5; }
+main.case .reddit-card .source { margin-top: auto; padding-top: 8px; font-size: 0.875rem; color: #66676b; }
+main.case .reddit-card .source a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@supports (grid-template-rows: subgrid) { @media (min-width: 1001px) { body.theme-supplysync main.case .reddit-card { grid-row: span 5; } } }
+main.case .reddit-votes small { flex-basis: 100%; }
