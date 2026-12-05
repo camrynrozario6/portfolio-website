@@ -893,3 +893,12 @@ body.theme-supplysync main.case .reddit-card .reddit-link { font-size: 0.875rem;
 main.case .reddit-link a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @supports (grid-template-rows: subgrid) { @media (min-width: 1001px) { main.case .reddit-foot { justify-content: flex-start; } } }
 @media (min-width: 1001px) { main.case .reddit-foot { margin-top: 0; align-self: start; } }
+/* Secondary research: even, tight spacing (no rows stretched to match the longest card) */
+body.theme-supplysync main.case #secondary-research .research-block { margin-top: 8px; }
+body.theme-supplysync main.case #secondary-research .reddit-grid { align-items: start; row-gap: 16px; column-gap: 24px; margin-top: 0; }
+body.theme-supplysync main.case #secondary-research .reddit-card { display: flex; flex-direction: column; grid-row: auto; gap: 12px; padding: 20px; }
+body.theme-supplysync main.case #secondary-research .reddit-card h4,
+body.theme-supplysync main.case #secondary-research .reddit-card blockquote p { line-height: 1.6; }
+body.theme-supplysync main.case #secondary-research .reddit-card .reddit-tags { padding: 0; }
+body.theme-supplysync main.case #secondary-research .reddit-foot { margin: 0; padding: 0; gap: 12px; align-self: stretch; }
+body.theme-supplysync main.case #secondary-research .reddit-link { min-height: 0; line-height: 1.6; }
