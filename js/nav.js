@@ -15,7 +15,7 @@
     { label: "Product Design", links: [
       { text: "Nook", href: "nook.html" },
       { text: "CIBC", href: "" },
-      { text: "SupplySync", href: "procurement.html" },
+      { text: "SupplySync", href: "supplysync.html" },
       { text: "PRESTO", href: "" }
     ]},
     { label: "Playground", links: [
