@@ -941,3 +941,7 @@ body.theme-supplysync main.case .ivalua-source { font-size: 0.875rem; }
 main.case .ivalua-source a { color: #66676b; text-decoration: underline; text-underline-offset: 3px; }
 main.case cite { font-style: italic; }
 body.theme-supplysync main.case #synthesis ul.synth-examples { list-style: disc; padding-left: 18px; }
+/* Ivalua stats: full page width, blue numbers */
+main.case .ivalua-stats li { max-width: none; width: 100%; grid-template-columns: 120px 1fr; }
+main.case .ivalua-stats .stat-num { color: #007AFF; font-size: 2.25rem; line-height: 1.1; }
+@media (max-width: 700px) { main.case .ivalua-stats li { grid-template-columns: 72px 1fr; } main.case .ivalua-stats .stat-num { font-size: 1.5rem; } }
