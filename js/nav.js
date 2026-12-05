@@ -44,9 +44,8 @@
       { text: "Overview", href: "#overview" },
       { text: "The Starting Point", href: "#starting-point" },
       // hidden for now: { text: "Primary Research Question", href: "#research-question" },
-      { text: "Secondary Research", href: "#secondary-research" },
-      { text: "Interview with an Industry Professional", href: "#industry-interview" },
-      { text: "Competitor Analysis", href: "#research" },
+      // covers Secondary Research, the industry interview and Competitor Analysis
+      { text: "Research", href: "#secondary-research" },
       { text: "TL;DR", href: "#synthesis" },
       { text: "Lo Fi Sketches", href: "#wireframes" },
       { text: "Mid Fidelity Testing", href: "#midfi" },
