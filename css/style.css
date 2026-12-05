@@ -976,3 +976,9 @@ body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.reddit
 
 /* SupplySync: Caladea research headers, matching the other headings */
 body.theme-supplysync main.case .split-title { font-family: var(--serif); font-weight: 400; }
+
+/* SupplySync: Reddit heading on one line, intro underneath */
+body.theme-supplysync main.case .split.reddit-split { row-gap: 12px; }
+body.theme-supplysync main.case .split.reddit-split .split-head { grid-column: 1 / -1; }
+body.theme-supplysync main.case .split.reddit-split .split-title span { display: inline; }
+body.theme-supplysync main.case .split.reddit-split .reddit-grid { margin-top: 20px; }
