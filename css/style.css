@@ -939,3 +939,4 @@ body.theme-supplysync main.case .ivalua-stats p { font-size: 1rem; line-height: 
 body.theme-supplysync main.case .ivalua-source { font-size: 0.875rem; }
 main.case .ivalua-source a { color: #66676b; text-decoration: underline; text-underline-offset: 3px; }
 main.case cite { font-style: italic; }
+body.theme-supplysync main.case #synthesis ul.synth-examples { list-style: disc; padding-left: 18px; }
