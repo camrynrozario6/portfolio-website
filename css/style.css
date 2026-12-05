@@ -974,8 +974,5 @@ body.theme-supplysync main.case .split.reddit-split .reddit-grid > .reddit-card 
 body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.finding-card.reddit-card { display: flex !important; flex-direction: column; }
 body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.reddit-card > div.reddit-foot { margin-top: auto !important; }
 
-/* SupplySync: Fraunces headers */
-body.theme-supplysync main.case .xl-header,
-body.theme-supplysync main.case h2.subheader,
-body.theme-supplysync main.case h3.subheader,
-body.theme-supplysync main.case .split-title { font-family: "Fraunces", Georgia, "Times New Roman", serif; }
+/* SupplySync: Caladea research headers, matching the other headings */
+body.theme-supplysync main.case .split-title { font-family: var(--serif); font-weight: 400; }
