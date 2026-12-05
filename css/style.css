@@ -849,3 +849,7 @@ main.case .pain-row[open] summary::after { transform: rotate(180deg); }
 main.case .pain-body { display: flex; flex-direction: column; gap: 8px; padding: 0 20px 20px; }
 body.theme-supplysync main.case .pain-body p { font-size: 1rem; color: #66676b; }
 main.case .pain-body .kw { font-weight: 500; color: #3d3e42; }
+main.case .pain-row summary { justify-content: flex-start; gap: 18px; }
+main.case .pain-row summary::after { margin-left: auto; }
+main.case .pain-row .pain-ico { flex: none; width: 26px; height: 26px; fill: currentColor; color: #007AFF; }
+main.case .pain-body { padding-left: 44px; }
