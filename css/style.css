@@ -907,12 +907,13 @@ body.theme-supplysync main.case .research-block { margin-top: 8px; gap: 8px; }
 body.theme-supplysync main.case #pain-points .pain-list { margin-top: 0; }
 body.theme-supplysync main.case #pain-points .pain-row summary { padding: 14px 0; }
 body.theme-supplysync main.case #pain-points .pain-body { padding-bottom: 14px; }
-/* SupplySync: synthesis table */
-main.case .synth-wrap { overflow-x: auto; }
-main.case .synth-table { width: 100%; min-width: 560px; border-collapse: collapse; }
-main.case .synth-table th, main.case .synth-table td { text-align: left; vertical-align: top; padding: 16px 24px 16px 0; border-bottom: 1px solid #dcdee3; font-weight: 400; font-size: 0.9375rem; line-height: 1.6; color: #66676b; }
-main.case .synth-table th:last-child, main.case .synth-table td:last-child { padding-right: 0; }
-main.case .synth-table th:first-child { width: 36%; }
-main.case .synth-table thead th { font-size: 0.8125rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: #8b8c90; padding-top: 8px; padding-bottom: 8px; }
-main.case .synth-theme { display: block; font-size: 1.0625rem; font-weight: 500; color: #3d3e42; }
-main.case .synth-desc { display: block; }
+/* SupplySync: synthesis findings and HMW boxes (flat colour) */
+main.case .synth-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+main.case .synth-box { display: flex; flex-direction: column; gap: 16px; padding: 28px 24px 36px; border-radius: 8px; }
+main.case .synth-findings { background: #dfe9fc; }
+main.case .synth-hmw { background: #0066d6; }
+body.theme-supplysync main.case .synth-box .synth-label { font-size: 1rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #6f747d; }
+body.theme-supplysync main.case .synth-box .synth-text { font-size: 1.125rem; font-weight: 500; line-height: 1.6; color: #44464b; }
+body.theme-supplysync main.case .synth-hmw .synth-label,
+body.theme-supplysync main.case .synth-hmw .synth-text { color: #fff; }
+@media (max-width: 700px) { main.case .synth-duo { grid-template-columns: 1fr; gap: 16px; } }
