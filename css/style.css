@@ -907,3 +907,7 @@ body.theme-supplysync main.case .research-block { margin-top: 8px; gap: 8px; }
 body.theme-supplysync main.case #pain-points .pain-list { margin-top: 0; }
 body.theme-supplysync main.case #pain-points .pain-row summary { padding: 14px 0; }
 body.theme-supplysync main.case #pain-points .pain-body { padding-bottom: 14px; }
+/* SupplySync TL;DR cards: light blue with orange headers (flat colour) */
+body.theme-supplysync main.case #synthesis .finding-card { background: #dfe9fc; box-shadow: none; overflow: hidden; padding-top: 0; }
+body.theme-supplysync main.case #synthesis .finding-card > .evidence-label:first-child { margin: 0 -20px; padding: 16px 20px; background: #f6933b; color: #1c1d20; font-weight: 600; }
+body.theme-supplysync main.case #synthesis .finding-card .evidence .hl { color: #0053ad; }
