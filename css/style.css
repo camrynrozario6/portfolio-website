@@ -666,7 +666,6 @@ main.case .findings .eyebrow { border: 0; padding: 0; margin: 0 0 4px; }
 @media (max-width: 700px) { .findings { padding: var(--s3); } }
 
 /* SupplySync: pain point cards */
-.pain-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); margin-top: var(--s4); }
 .pain-card {
   display: flex; flex-direction: column; gap: 12px; padding: var(--s4) var(--s3);
   border-radius: var(--radius);
@@ -678,6 +677,7 @@ main.case .pain-card p { font-size: 1rem; line-height: 1.55; }
 main.case .pain-card .source { margin-top: auto; padding-top: var(--s1); font-size: 0.875rem; }
 main.case .pain-card .pain-label { font-size: 0.875rem; font-style: italic; color: var(--secondary-brown); margin-bottom: -4px; }
 .pain-card .source a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.pain-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); margin-top: var(--s4); }
 @media (max-width: 1000px) { .pain-grid { grid-template-columns: 1fr; } }
 
 /* SupplySync: initial assumptions (subsection of The Starting Point) */
@@ -830,7 +830,6 @@ body.theme-supplysync main.case section > .eyebrow,
 body.theme-supplysync main.case .sub > .eyebrow { margin-bottom: -8px; }
 
 /* SupplySync: soft, minimal style for every card (illustrations kept) */
-main.case .pain-grid { margin-top: var(--s3); }
 body.theme-supplysync main.case .finding-grid { column-gap: 48px; row-gap: 32px; }
 body.theme-supplysync main.case .finding-card { padding: 24px 20px 32px; border-radius: 8px; background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15), #fff); box-shadow: 0 2px 14px rgba(20, 20, 22, 0.035); }
 body.theme-supplysync main.case .finding-card h4 { font-size: 1.125rem; color: #55565a; }
@@ -838,8 +837,15 @@ body.theme-supplysync main.case .finding-card p,
 body.theme-supplysync main.case .finding-card li { color: #66676b; }
 body.theme-supplysync main.case .finding-card .evidence-block { padding-top: 8px; border-top: 0; }
 body.theme-supplysync main.case .finding-card .evidence-label { color: #8b8c90; }
-body.theme-supplysync main.case .pain-item { grid-row: span 3; }
-body.theme-supplysync main.case .pain-item .evidence-block { gap: 4px; }
-main.case .pain-item .impact { font-size: 0.9375rem; line-height: 1.6; }
-main.case .pain-item .kw { font-weight: 500; color: #3d3e42; }
-@media (max-width: 1000px) { body.theme-supplysync main.case .finding-grid { row-gap: 20px; } body.theme-supplysync main.case .pain-item { grid-row: auto; } }
+@media (max-width: 1000px) { body.theme-supplysync main.case .finding-grid { row-gap: 20px; } }
+
+/* SupplySync: purchaser pain points as a dropdown list */
+main.case .pain-list { margin-top: var(--s3); }
+main.case .pain-row { border-bottom: 1px solid #dcdee3; }
+main.case .pain-row summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 0; cursor: pointer; list-style: none; font-size: 1.0625rem; color: #55565a; }
+main.case .pain-row summary::-webkit-details-marker { display: none; }
+main.case .pain-row summary::after { content: ""; flex: none; margin-right: 6px; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid #55565a; }
+main.case .pain-row[open] summary::after { transform: rotate(180deg); }
+main.case .pain-body { display: flex; flex-direction: column; gap: 8px; padding: 0 20px 20px; }
+body.theme-supplysync main.case .pain-body p { font-size: 1rem; color: #66676b; }
+main.case .pain-body .kw { font-weight: 500; color: #3d3e42; }
