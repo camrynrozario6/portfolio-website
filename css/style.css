@@ -1078,3 +1078,17 @@ main.case #wireframes > .wide-img { display: block; height: auto; border: 1px so
 body.theme-supplysync main.case #research .split-title span { display: inline; }
 body.theme-supplysync main.case .cmp-logo { display: inline-block; height: 18px; width: auto; margin: 0 4px 0 0; vertical-align: -3px; border-radius: 0; box-shadow: none; }
 body.theme-supplysync main.case .cmp-logo[alt="Coupa"] { height: 22px; margin-right: 0; vertical-align: -6px; }
+/* smaller competitor table */
+body.theme-supplysync main.case .cmp { max-width: 820px; }
+body.theme-supplysync main.case .cmp-source { max-width: 820px; }
+body.theme-supplysync main.case .cmp-head { font-size: .875rem; padding: 0 0 8px; }
+body.theme-supplysync main.case .cmp-row:not(.cmp-head) { padding: 12px 0; }
+body.theme-supplysync main.case .cmp-feature { gap: 10px; }
+body.theme-supplysync main.case .cmp-feature h3 { font-size: .875rem; margin: 0 0 2px; }
+body.theme-supplysync main.case .cmp-feature p { font-size: .75rem; line-height: 1.45; }
+body.theme-supplysync main.case .cmp-icon { flex-basis: 26px; height: 26px; border-radius: 6px; }
+body.theme-supplysync main.case .cmp-icon svg { width: 16px; height: 16px; }
+body.theme-supplysync main.case .cmp-tag { font-size: .75rem; padding: 4px 10px; }
+body.theme-supplysync main.case .cmp-logo { height: 15px; }
+body.theme-supplysync main.case .cmp-logo[alt="Coupa"] { height: 18px; }
+body.theme-supplysync main.case .cmp-source { font-size: .75rem; }
