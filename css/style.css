@@ -1038,3 +1038,8 @@ body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-
   body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid > figure.finding-card.reddit-card { grid-template-rows: auto auto auto auto 1fr; }
   body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.reddit-card > div.reddit-foot { align-self: end; }
 }
+
+/* Reddit posts: a little colour for scanning */
+body.theme-supplysync main.case .reddit-split figure.reddit-card mark { background: rgba(0, 122, 255, 0.12); padding: 0 2px; border-radius: 3px; }
+body.theme-supplysync main.case .reddit-split figure.reddit-card > .source { color: #c23a00; }
+body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-tags li:nth-child(n) { color: #0058B8; }
