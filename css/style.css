@@ -994,3 +994,22 @@ body.theme-supplysync main.case #synthesis { margin-top: 144px; }
   body.theme-supplysync main.case #research,
   body.theme-supplysync main.case #synthesis { margin-top: 88px; }
 }
+
+/* Reddit posts: no cards, one horizontal row per post */
+body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid > figure.finding-card.reddit-card {
+  display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  grid-template-areas: "source quote" "title quote" "foot tags"; grid-template-rows: auto 1fr auto;
+  column-gap: 32px; row-gap: 12px; align-items: start; height: auto; padding: 28px 0;
+  background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none;
+}
+body.theme-supplysync main.case .reddit-split figure.reddit-card > .source { grid-area: source; }
+body.theme-supplysync main.case .reddit-split figure.reddit-card > h4 { grid-area: title; margin: 0; }
+body.theme-supplysync main.case .reddit-split figure.reddit-card > blockquote { grid-area: quote; }
+body.theme-supplysync main.case .reddit-split figure.reddit-card > .reddit-tags { grid-area: tags; }
+body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.reddit-card > div.reddit-foot { grid-area: foot; margin-top: 0 !important; }
+@media (max-width: 800px) {
+  body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid > figure.finding-card.reddit-card {
+    grid-template-columns: minmax(0, 1fr); grid-template-areas: "source" "title" "quote" "tags" "foot"; grid-template-rows: none;
+  }
+}
