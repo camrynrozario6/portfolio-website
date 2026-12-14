@@ -1092,3 +1092,4 @@ body.theme-supplysync main.case .cmp-tag { font-size: .75rem; padding: 4px 10px;
 body.theme-supplysync main.case .cmp-logo { height: 15px; }
 body.theme-supplysync main.case .cmp-logo[alt="Coupa"] { height: 18px; }
 body.theme-supplysync main.case .cmp-source { font-size: .75rem; }
+body.theme-supplysync main.case .cmp-logo[alt^="Microsoft"] { height: 28px; margin-right: 0; vertical-align: middle; }
