@@ -133,7 +133,7 @@
 
 /* ============================================================
    Page-load animation: each block fades in and flows up, one after another.
-   Blocks further down the page flow up when you scroll to them.
+   Only the first screen animates; everything below is just there.
    ============================================================ */
 (function () {
   var root = document.documentElement;
@@ -171,17 +171,7 @@
       if (el.getBoundingClientRect().top < firstScreen) show(el, Math.min(loadIndex++ * STEP, MAX));
     });
 
-    // The rest: flow up as they scroll into view
-    if (!("IntersectionObserver" in window)) { items.forEach(function (el) { show(el, 0); }); return; }
-    var batch = 0, batchTimer = null;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        io.unobserve(e.target);
-        show(e.target, Math.min(batch++ * STEP, MAX));
-        clearTimeout(batchTimer); batchTimer = setTimeout(function () { batch = 0; }, 120);
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    items.forEach(function (el) { if (!el.classList.contains("in")) io.observe(el); });
+    // The rest: already visible, no reveal on scroll
+    items.forEach(function (el) { if (!el.classList.contains("in")) el.classList.remove("rv"); });
   });
 })();
