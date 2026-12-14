@@ -1048,3 +1048,6 @@ body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-tags li
 main.case .brand-boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
 main.case .brand-boards img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 @media (max-width: 800px) { main.case .brand-boards { grid-template-columns: minmax(0, 1fr); } }
+
+/* SupplySync lo-fi sketch */
+main.case #wireframes > .wide-img { display: block; height: auto; border: 1px solid var(--line); background: #fff; padding: 20px; box-sizing: border-box; }
