@@ -1052,7 +1052,5 @@ main.case .brand-boards img { display: block; width: 100%; height: auto; border:
 /* SupplySync lo-fi sketch */
 main.case #wireframes > .wide-img { display: block; height: auto; border: 1px solid var(--line); background: #fff; padding: 20px; box-sizing: border-box; }
 
-/* SupplySync competitor analysis, minimal: no cards or illustrations */
-body.theme-supplysync main.case #research .finding-grid > .finding-card { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: 24px 0 0; }
-body.theme-supplysync main.case #research .finding-card .finding-illo { display: none; }
-body.theme-supplysync main.case #research .finding-grid { margin-top: 32px; }
+body.theme-supplysync main.case #research .stat-rows li { grid-template-columns: 5.5rem minmax(0, 1fr); }
+body.theme-supplysync main.case #research .stat-num { white-space: nowrap; }
