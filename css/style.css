@@ -1031,3 +1031,10 @@ body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-foot { 
 body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid > figure.finding-card.reddit-card {
   grid-template-columns: minmax(0, 1fr); grid-template-areas: "source" "title" "quote" "tags" "foot"; grid-template-rows: none;
 }
+
+/* Reddit posts: three plain columns, stacked on small screens */
+@media (min-width: 1001px) {
+  body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 32px; }
+  body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid > figure.finding-card.reddit-card { grid-template-rows: auto auto auto auto 1fr; }
+  body.theme-supplysync main.case .split.reddit-split .reddit-grid > figure.reddit-card > div.reddit-foot { align-self: end; }
+}
