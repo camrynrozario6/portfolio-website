@@ -1075,3 +1075,4 @@ main.case #wireframes > .wide-img { display: block; height: auto; border: 1px so
   .cmp-spacer { display: none; }
   .cmp-feature { grid-column: 1 / -1; }
 }
+body.theme-supplysync main.case #research .split-title span { display: inline; }
