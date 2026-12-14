@@ -1026,3 +1026,8 @@ body.theme-supplysync main.case .reddit-split figure.reddit-card .comment-pill {
 body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-votes svg { display: none; }
 body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-votes .sr { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
 body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-foot { gap: 2px; }
+
+/* Reddit rows: single column, quote under the title */
+body.theme-supplysync main.case #secondary-research .split.reddit-split .reddit-grid > figure.finding-card.reddit-card {
+  grid-template-columns: minmax(0, 1fr); grid-template-areas: "source" "title" "quote" "tags" "foot"; grid-template-rows: none;
+}
