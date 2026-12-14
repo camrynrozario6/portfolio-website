@@ -55,6 +55,20 @@
     ]}
   ];
 
+  var cibc = [
+    { label: "CIBC Index", links: [
+      { text: "Overview", href: "#overview" },
+      { text: "The Starting Point", href: "#starting-point" },
+      { text: "Research", href: "#research-methods" },
+      { text: "TL;DR", href: "#synthesis" },
+      { text: "Lo Fi Sketches", href: "#wireframes" },
+      { text: "Visual Design", href: "#brand" },
+      { text: "Final Product", href: "#final" },
+      { text: "Feedback", href: "#feedback" },
+      { text: "Reflections", href: "#reflections" }
+    ]}
+  ];
+
   var page = (location.pathname.split("/").pop() || "home.html").replace(/\.html$/, "") || "home";
   if (page === "index") page = "home";
 
@@ -71,7 +85,7 @@
   }
 
   document.querySelectorAll(".site-nav").forEach(function (el) {
-    var sections = { nook: nook, supplysync: supplysync }[el.dataset.nav] || main;
+    var sections = { nook: nook, supplysync: supplysync, cibc: cibc }[el.dataset.nav] || main;
     var top =
       '<div class="nav-section nav-top">' +
         '<a class="logo" href="home.html" aria-label="Home">' + FISH + "</a>" +
