@@ -49,7 +49,7 @@
       { text: "TL;DR", href: "#synthesis" },
       { text: "Lo Fi Sketches", href: "#wireframes" },
       { text: "Mid Fidelity Testing", href: "#midfi" },
-      { text: "Brand Identity and Design System", href: "#brand" },
+      { text: "Brand Identity", href: "#brand" },
       { text: "Final Product", href: "#final" },
       { text: "Reflections", href: "#reflections" }
     ]}
