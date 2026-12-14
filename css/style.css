@@ -1047,6 +1047,4 @@ body.theme-supplysync main.case .reddit-split figure.reddit-card .reddit-tags li
 /* SupplySync brand boards: two across, one on phones */
 main.case .brand-boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
 main.case .brand-boards img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
-main.case #brand > .wide-img { height: auto; }
 @media (max-width: 800px) { main.case .brand-boards { grid-template-columns: minmax(0, 1fr); } }
-main.case #brand > .wide-img { width: min(100%, 680px); align-self: center; }
