@@ -1101,13 +1101,13 @@ body.theme-supplysync main.case .cmp-source { margin-top: 8px; margin-bottom: 0;
 body.theme-supplysync main.case #research { padding-top: 0; padding-bottom: 0; margin-top: 64px; }
 body.theme-supplysync main.case #research + section { margin-top: 64px; }
 /* TL;DR spacing */
-body.theme-supplysync main.case section#synthesis { margin-top: 128px; }
+body.theme-supplysync main.case section#synthesis { margin-top: 80px; }
 body.theme-supplysync main.case #synthesis .split-title span { text-wrap: balance; }
-body.theme-supplysync main.case #synthesis .research-block { margin-top: 56px; }
+body.theme-supplysync main.case #synthesis .research-block { margin-top: 24px; }
 body.theme-supplysync main.case #synthesis .finding-grid { column-gap: 24px; }
-body.theme-supplysync main.case #synthesis .finding-card { padding: 32px 28px 40px; gap: 16px; }
-body.theme-supplysync main.case #synthesis + section { margin-top: 128px; }
+body.theme-supplysync main.case #synthesis .finding-card { padding: 24px 22px 28px; gap: 12px; }
+body.theme-supplysync main.case #synthesis + section { margin-top: 80px; }
 @media (max-width: 860px) {
-  body.theme-supplysync main.case section#synthesis, body.theme-supplysync main.case #synthesis + section { margin-top: 80px; }
-  body.theme-supplysync main.case #synthesis .research-block { margin-top: 32px; }
+  body.theme-supplysync main.case section#synthesis, body.theme-supplysync main.case #synthesis + section { margin-top: 56px; }
+  body.theme-supplysync main.case #synthesis .research-block { margin-top: 20px; }
 }
