@@ -1076,3 +1076,4 @@ main.case #wireframes > .wide-img { display: block; height: auto; border: 1px so
   .cmp-feature { grid-column: 1 / -1; }
 }
 body.theme-supplysync main.case #research .split-title span { display: inline; }
+body.theme-supplysync main.case .cmp-logo { display: inline-block; height: 18px; width: auto; margin: 0 4px 0 0; vertical-align: -3px; border-radius: 0; box-shadow: none; }
