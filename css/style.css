@@ -1122,3 +1122,4 @@ body.theme-supplysync main.case .reflect-card p:last-child { margin-bottom: 0; }
 /* CIBC case study template */
 .ph { display: flex; align-items: center; justify-content: center; min-height: 240px; margin-top: 16px; padding: 24px; border: 1.5px dashed rgba(41,41,41,.25); border-radius: 8px; color: #6A6A68; text-align: center; }
 body.theme-cibc main.case section#synthesis .finding-card:nth-child(2) { background: #9e1b32; }
+body.theme-cibc main.case .case-hero { background: none; aspect-ratio: auto; height: auto; padding: 0; } body.theme-cibc main.case .case-hero img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; }
