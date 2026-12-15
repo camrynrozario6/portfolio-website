@@ -1121,5 +1121,24 @@ body.theme-supplysync main.case .reflect-card p:last-child { margin-bottom: 0; }
 @media (max-width: 860px) { .reflect-grid { grid-template-columns: minmax(0, 1fr); } }
 /* CIBC case study template */
 .ph { display: flex; align-items: center; justify-content: center; min-height: 240px; margin-top: 16px; padding: 24px; border: 1.5px dashed rgba(41,41,41,.25); border-radius: 8px; color: #6A6A68; text-align: center; }
-body.theme-cibc main.case section#synthesis .finding-card:nth-child(2) { background: #9e1b32; }
+body.theme-cibc main.case section#synthesis .finding-card:nth-child(2) { background: #C41F3F; }
 body.theme-cibc main.case .case-hero { background: none; aspect-ratio: auto; height: auto; padding: 0; } body.theme-cibc main.case .case-hero img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; }
+/* CIBC colour scheme, taken from the hero image: red #C41F3F, soft greys, warm off-white */
+body.theme-cibc {
+  --background-cream: rgb(250, 247, 247);
+  --red: #C41F3F;
+  --green: #C41F3F;
+  --tag: rgba(196, 31, 63, 0.08);
+  background: var(--background-cream);
+}
+body.theme-cibc .callout { background: rgba(196, 31, 63, 0.07); }
+body.theme-cibc .site-nav a.active, body.theme-cibc .site-nav a[aria-current] { color: #C41F3F; }
+body.theme-cibc main.case .stat-rows .stat-num, body.theme-cibc main.case .ivalua-stats .stat-num { color: #C41F3F; }
+body.theme-cibc main.case #synthesis .finding-card { background: #F3E4E7; }
+body.theme-cibc main.case #synthesis .finding-card:nth-child(1) { background: #fff; }
+body.theme-cibc main.case #synthesis .finding-card:nth-child(2) { background: #C41F3F; }
+body.theme-cibc main.case #synthesis .finding-card .evidence .hl { color: #C41F3F; }
+body.theme-cibc .cmp-icon { color: #C41F3F; background: #F3E4E7; }
+body.theme-cibc .cmp-f { background: #C41F3F; color: #fff; }
+body.theme-cibc .cmp-h { background: #F3E4E7; }
+body.theme-cibc .reflect-card:nth-child(2) { background: #F3E4E7; }
