@@ -1165,3 +1165,6 @@ body.theme-cibc .reflect-card:nth-child(2) { background: #F3E4E7; }
 .cb-pains h4 { font-size: var(--t-lead); font-weight: 600; }
 @media (max-width: 700px) { .cb-pains ul { grid-template-columns: 1fr; } }
 .cb-counts .stat-num { display: block; font-family: var(--serif); font-size: var(--t-h2); line-height: 1.2; }
+
+/* Keep the first research block close under the "Research" label */
+main.case section#research-methods + section { margin-top: var(--s3); }
