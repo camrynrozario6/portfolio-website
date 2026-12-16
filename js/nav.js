@@ -57,13 +57,13 @@
 
   var cibc = [
     { label: "CIBC Index", links: [
-      { text: "Overview", href: "#overview" },
-      { text: "Introduction", href: "#starting-point" },
-      { text: "Research", href: "#research-methods" },
-      { text: "Lo Fi Sketches", href: "#wireframes" },
-      { text: "Final Product", href: "#final" },
-      { text: "Feedback", href: "#feedback" },
-      { text: "Reflections", href: "#reflections" }
+      { text: "The Project", href: "#overview" },
+      { text: "Why I Started", href: "#starting-point" },
+      { text: "What I Learned", href: "#research-methods" },
+      { text: "Early Ideas", href: "#wireframes" },
+      { text: "The Redesign", href: "#final" },
+      { text: "User Reactions", href: "#feedback" },
+      { text: "Looking Back", href: "#reflections" }
     ]}
   ];
 
