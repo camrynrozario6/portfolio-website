@@ -1171,3 +1171,9 @@ main.case section#research-methods + section { margin-top: var(--s3); }
 
 /* CIBC: not-affiliated note */
 main.case .sub > p.disclaimer { font-size: var(--t-small); font-style: italic; color: var(--secondary-brown); }
+
+/* CIBC: user survey */
+.cb-stats { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
+.cb-stats li { border: 1px solid var(--line); border-radius: 16px; padding: var(--s3); display: flex; flex-direction: column; gap: var(--s1); }
+.cb-num { font-family: var(--serif); font-size: var(--t-h2); line-height: 1.2; color: #C41F3E; }
+@media (max-width: 700px) { .cb-stats { grid-template-columns: 1fr; } }
