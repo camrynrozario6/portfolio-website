@@ -1185,3 +1185,5 @@ main.case #secondary-research .quotes blockquote p, main.case #user-survey .quot
 main.case #secondary-research .quotes cite, main.case #user-survey .quotes cite { font-size: 0.875rem; }
 main.case #user-survey > p.disclaimer { font-size: 0.875rem; font-style: italic; color: var(--secondary-brown); }
 main.case #user-survey .stat-num { white-space: nowrap; color: #C41F3E; }
+main.case #secondary-research .split-head .cb-counts { width: 100%; margin-top: var(--s2); }
+main.case #secondary-research .split > .quotes { margin: 0; }
