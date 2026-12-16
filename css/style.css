@@ -1142,3 +1142,8 @@ body.theme-cibc .cmp-icon { color: #C41F3F; background: #F3E4E7; }
 body.theme-cibc .cmp-f { background: #C41F3F; color: #fff; }
 body.theme-cibc .cmp-h { background: #F3E4E7; }
 body.theme-cibc .reflect-card:nth-child(2) { background: #F3E4E7; }
+
+/* Previous / next links at the bottom of each case study */
+.case-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s2); margin-top: var(--s7); padding-top: var(--s4); border-top: 1px solid var(--line); }
+.case-pager a { text-decoration: underline; text-underline-offset: 4px; }
+.case-pager .next { margin-left: auto; text-align: right; }
