@@ -1,6 +1,6 @@
 /* ============================================================
    Shared navigation — edit links here and every page updates.
-   Each page has <aside class="site-nav" data-nav="main|nook|supplysync">.
+   Each page has <aside class="site-nav" data-nav="main|nook|supplysync|cibc">.
    ============================================================ */
 (function () {
   var FISH =
@@ -14,7 +14,7 @@
   var main = [
     { label: "Product Design", links: [
       { text: "Nook", href: "nook.html" },
-      { text: "CIBC", href: "" },
+      { text: "CIBC", href: "cibc.html" },
       { text: "SupplySync", href: "supplysync.html" },
       // hidden for now: { text: "PRESTO", href: "" }
     ]},
