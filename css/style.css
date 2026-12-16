@@ -1180,3 +1180,6 @@ main.case .sub > p.disclaimer { font-size: var(--t-small); font-style: italic; c
 main.case #pain-points .cb-pains { margin-top: 0; }
 main.case #secondary-research .quotes blockquote, main.case #user-survey .quotes blockquote { border-left-color: #C41F3E; }
 main.case #secondary-research .quotes, main.case #user-survey .quotes { margin-top: var(--s3); }
+main.case #secondary-research .quotes blockquote, main.case #user-survey .quotes blockquote { padding-block: var(--s1); gap: 4px; }
+main.case #secondary-research .quotes blockquote p, main.case #user-survey .quotes blockquote p { font-size: 1rem; line-height: 1.55; }
+main.case #secondary-research .quotes cite, main.case #user-survey .quotes cite { font-size: 0.875rem; }
