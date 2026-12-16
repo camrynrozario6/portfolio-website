@@ -1147,3 +1147,21 @@ body.theme-cibc .reflect-card:nth-child(2) { background: #F3E4E7; }
 .case-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s2); margin-top: var(--s7); padding-top: var(--s4); border-top: 1px solid var(--line); }
 .case-pager a { text-decoration: underline; text-underline-offset: 4px; }
 .case-pager .next { margin-left: auto; text-align: right; }
+
+/* CIBC: Reddit research */
+.cb-counts, .cb-pains ul { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s3); }
+.cb-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--s2); }
+.cb-quotes { display: flex; flex-direction: column; gap: var(--s4); margin-top: var(--s3); }
+.cb-quote { margin: 0; padding-left: var(--s3); border-left: 3px solid var(--line); display: flex; flex-direction: column; gap: var(--s1); }
+.cb-quote figcaption { font-weight: 600; }
+.cb-quote blockquote { margin: 0; }
+.cb-quote blockquote p { font-size: var(--t-lead); font-weight: 600; line-height: 1.45; }
+.cb-tag { color: var(--secondary-brown); }
+.cb-pains { border-top: 1px solid var(--line); margin-top: var(--s4); padding-top: var(--s4); }
+.case section .cb-pains h3.subheader { margin: 0 0 var(--s3); }
+.cb-pains ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cb-pains li { display: flex; flex-direction: column; gap: var(--s1); }
+.cb-pains svg { width: 28px; height: 28px; }
+.cb-pains h4 { font-size: var(--t-lead); font-weight: 600; }
+@media (max-width: 700px) { .cb-pains ul { grid-template-columns: 1fr; } }
+.cb-counts .stat-num { display: block; font-family: var(--serif); font-size: var(--t-h2); line-height: 1.2; }
