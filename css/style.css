@@ -1190,3 +1190,4 @@ main.case #secondary-research .split > .quotes { margin: 0; }
 main.case #user-survey .survey-cols { margin-top: var(--s4); }
 main.case #user-survey .survey-cols > * { margin: 0; }
 body.theme-supplysync main.case #user-survey .split-title span, main.case #user-survey .split-title span { display: inline; }
+@media (min-width: 901px) { body.theme-supplysync main.case #user-survey .split.survey-cols, main.case #user-survey .split.survey-cols { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
