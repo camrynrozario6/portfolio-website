@@ -1191,3 +1191,10 @@ main.case #user-survey .survey-cols { margin-top: var(--s4); }
 main.case #user-survey .survey-cols > * { margin: 0; }
 body.theme-supplysync main.case #user-survey .split-title span, main.case #user-survey .split-title span { display: inline; }
 @media (min-width: 901px) { body.theme-supplysync main.case #user-survey .split.survey-cols, main.case #user-survey .split.survey-cols { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } }
+main.case #feedback .split-title { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 1.2rem + 1vw, 2.1rem); line-height: 1.25; }
+main.case #feedback .split-title span { display: inline; color: #777b83; }
+body.theme-supplysync main.case #feedback .split-title span { display: inline; }
+main.case #feedback .quotes { margin-top: var(--s3); }
+main.case #feedback .quotes blockquote { border-left-color: #C41F3E; padding-block: var(--s1); gap: 4px; }
+main.case #feedback .quotes blockquote p { font-size: 1rem; line-height: 1.55; }
+main.case #feedback .quotes cite { font-size: 0.875rem; }
