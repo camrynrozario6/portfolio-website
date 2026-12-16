@@ -1178,3 +1178,5 @@ main.case .sub > p.disclaimer { font-size: var(--t-small); font-style: italic; c
 .cb-num { font-family: var(--serif); font-size: var(--t-h2); line-height: 1.2; color: #C41F3E; }
 @media (max-width: 700px) { .cb-stats { grid-template-columns: 1fr; } }
 main.case #pain-points .cb-pains { margin-top: 0; }
+main.case #secondary-research .quotes blockquote, main.case #user-survey .quotes blockquote { border-left-color: #C41F3E; }
+main.case #secondary-research .quotes, main.case #user-survey .quotes { margin-top: var(--s3); }
