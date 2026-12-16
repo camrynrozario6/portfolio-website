@@ -1168,3 +1168,6 @@ body.theme-cibc .reflect-card:nth-child(2) { background: #F3E4E7; }
 
 /* Keep the first research block close under the "Research" label */
 main.case section#research-methods + section { margin-top: var(--s3); }
+
+/* CIBC: not-affiliated note */
+main.case .sub > p.disclaimer { font-size: var(--t-small); font-style: italic; color: var(--secondary-brown); }
