@@ -60,7 +60,6 @@
       { text: "Overview", href: "#overview" },
       { text: "Where It Began", href: "#starting-point" },
       { text: "What I Learned", href: "#research-methods" },
-      { text: "Early Ideas", href: "#wireframes" },
       { text: "The Redesign", href: "#final" },
       { text: "User Reactions", href: "#feedback" },
       { text: "Looking Back", href: "#reflections" }
