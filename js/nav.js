@@ -57,8 +57,8 @@
 
   var cibc = [
     { label: "CIBC Index", links: [
-      { text: "The Project", href: "#overview" },
-      { text: "Why I Started", href: "#starting-point" },
+      { text: "Overview", href: "#overview" },
+      { text: "Where It Began", href: "#starting-point" },
       { text: "What I Learned", href: "#research-methods" },
       { text: "Early Ideas", href: "#wireframes" },
       { text: "The Redesign", href: "#final" },
