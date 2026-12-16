@@ -60,7 +60,6 @@
       { text: "Overview", href: "#overview" },
       { text: "Introduction", href: "#starting-point" },
       { text: "Research", href: "#research-methods" },
-      { text: "TL;DR", href: "#synthesis" },
       { text: "Lo Fi Sketches", href: "#wireframes" },
       { text: "Visual Design", href: "#brand" },
       { text: "Final Product", href: "#final" },
