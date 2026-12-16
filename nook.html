@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261216s">
+  <link rel="stylesheet" href="css/style.css?v=20261216t">
   <script>/* page-load animation: hide content until it flows in (skipped if reduced motion) */
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       document.documentElement.classList.add("js-reveal");
@@ -374,6 +374,12 @@
 
       <section id="final" class="ruled">
         <p class="eyebrow">Final Product</p>
+        <video class="feature-video" id="feature-video" src="assets/nook-features.mp4?v=1" poster="assets/nook-features-poster.jpg?v=1" controls muted playsinline preload="metadata" aria-label="Screen recording of the Nook prototype showing discovery, filtering and host verification"></video>
+        <div class="feature-jumps" role="group" aria-label="Skip to a feature">
+          <button type="button" data-start="0" aria-pressed="true">Discover</button>
+          <button type="button" data-start="27.6" aria-pressed="false">Filter</button>
+          <button type="button" data-start="50.8" aria-pressed="false">Verified hosts</button>
+        </div>
       </section>
 
       <section id="reflections" class="ruled">
@@ -394,6 +400,25 @@
         if (f.contentWindow === e.source) f.style.height = e.data.embedHeight + "px";
       });
     });
+  </script>
+  <script>/* Final product video: buttons skip to each feature and follow playback */
+  (function () {
+    var v = document.getElementById("feature-video");
+    var buttons = Array.prototype.slice.call(document.querySelectorAll(".feature-jumps button"));
+    function mark() {
+      var now = 0;
+      buttons.forEach(function (b, i) { if (v.currentTime >= +b.dataset.start - 0.05) now = i; });
+      buttons.forEach(function (b, i) { b.setAttribute("aria-pressed", i === now); });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        v.currentTime = +b.dataset.start;
+        v.play().catch(function () {});
+        mark();
+      });
+    });
+    v.addEventListener("timeupdate", mark);
+  })();
   </script>
   <script>/* Nook video players (header + key solutions): play/pause, scrub, replay, autoplay on load */
   (function () {
