@@ -61,7 +61,6 @@
       { text: "Introduction", href: "#starting-point" },
       { text: "Research", href: "#research-methods" },
       { text: "Lo Fi Sketches", href: "#wireframes" },
-      { text: "Visual Design", href: "#brand" },
       { text: "Final Product", href: "#final" },
       { text: "Feedback", href: "#feedback" },
       { text: "Reflections", href: "#reflections" }
