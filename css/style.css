@@ -1184,3 +1184,4 @@ main.case #secondary-research .quotes blockquote, main.case #user-survey .quotes
 main.case #secondary-research .quotes blockquote p, main.case #user-survey .quotes blockquote p { font-size: 1rem; line-height: 1.55; }
 main.case #secondary-research .quotes cite, main.case #user-survey .quotes cite { font-size: 0.875rem; }
 main.case #user-survey > p.disclaimer { font-size: 0.875rem; font-style: italic; color: var(--secondary-brown); }
+main.case #user-survey .stat-num { white-space: nowrap; color: #C41F3E; }
